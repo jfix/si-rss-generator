@@ -4,6 +4,7 @@
 
 ### November
 
+- **28 November 2026** — 🟡 **Damage**: [AVI_05](https://www.instagram.com/explore/tags/AVI_05), [CAPF_01](https://www.instagram.com/explore/tags/CAPF_01), [CAPF_07](https://www.instagram.com/explore/tags/CAPF_07)
 - **25 November 2026** — 🟢 **New**: [LAP_60](https://www.instagram.com/explore/tags/LAP_60), [KAT_07](https://www.instagram.com/explore/tags/KAT_07), [KAT_18](https://www.instagram.com/explore/tags/KAT_18)
 - **24 November 2026** — 🟢 **New**: [LAP_18](https://www.instagram.com/explore/tags/LAP_18), [LAP_69](https://www.instagram.com/explore/tags/LAP_69)
 - **23 November 2026** — 🔴 **Destruction**: [MLB_17](https://www.instagram.com/explore/tags/MLB_17), [PRT_12](https://www.instagram.com/explore/tags/PRT_12), [PRT_19](https://www.instagram.com/explore/tags/PRT_19)
