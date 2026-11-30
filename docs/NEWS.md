@@ -4,6 +4,7 @@
 
 ### November
 
+- **30 November 2026** — 🟢 **New**: [BDA_47](https://www.instagram.com/explore/tags/BDA_47), [VRN_06](https://www.instagram.com/explore/tags/VRN_06), [VRN_07](https://www.instagram.com/explore/tags/VRN_07), [VRN_08](https://www.instagram.com/explore/tags/VRN_08), [VRN_10](https://www.instagram.com/explore/tags/VRN_10)
 - **29 November 2026** — 🟢 **Reactivated**: [VRN_12](https://www.instagram.com/explore/tags/VRN_12)
 - **28 November 2026** — 🟡 **Damage**: [AVI_05](https://www.instagram.com/explore/tags/AVI_05), [CAPF_01](https://www.instagram.com/explore/tags/CAPF_01), [CAPF_07](https://www.instagram.com/explore/tags/CAPF_07)
 - **25 November 2026** — 🟢 **New**: [LAP_60](https://www.instagram.com/explore/tags/LAP_60), [KAT_07](https://www.instagram.com/explore/tags/KAT_07), [KAT_18](https://www.instagram.com/explore/tags/KAT_18)

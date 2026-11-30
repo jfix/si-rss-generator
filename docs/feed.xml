@@ -4,7 +4,7 @@
         <title>Space Invaders News</title>
         <link>https://jfix.github.io/si-rss-generator</link>
         <description>Latest updates on Space Invaders creations, destructions, and damage. Data sourced from invader-spotter.art - a community project tracking Space Invaders worldwide.</description>
-        <lastBuildDate>Mon, 30 Nov 2026 07:09:15 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 20:57:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>SI RSS Generator</generator>
         <language>en</language>
@@ -15,6 +15,13 @@
             <link>https://jfix.github.io/si-rss-generator</link>
         </image>
         <copyright>Data from invader-spotter.art - SI RSS Generator</copyright>
+        <item>
+            <title><![CDATA[Monday, November 30, 2026]]></title>
+            <link>https://jfix.github.io/si-rss-generator/#2026-11-30</link>
+            <guid>https://jfix.github.io/si-rss-generator#2026-11-30</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[<ul><li>🟢 <strong>new</strong>: BDA_47, VRN_06, VRN_07, VRN_08, VRN_10</li></ul><p><strong>Original:</strong> <em>Ajout d&#039;un SI de l&#039;invasion des Bermudes: BDA_47. Réactivation de VRN_06, VRN_07, VRN_08 et VRN_10.</em></p>]]></description>
+        </item>
         <item>
             <title><![CDATA[Sunday, November 29, 2026]]></title>
             <link>https://jfix.github.io/si-rss-generator/#2026-11-29</link>
@@ -483,13 +490,6 @@
             <guid>https://jfix.github.io/si-rss-generator#2026-09-01</guid>
             <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[<ul><li>🟡 <strong>damage</strong>: PA_1346, BAB_13</li></ul><p><strong>Original:</strong> <em>Réactivation de PA_1346. Dégradation de BAB_13</em></p>]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Monday, August 31, 2026]]></title>
-            <link>https://jfix.github.io/si-rss-generator/#2026-08-31</link>
-            <guid>https://jfix.github.io/si-rss-generator#2026-08-31</guid>
-            <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[<ul><li>🟢 <strong>reactivated</strong>: PA_242</li></ul><p><strong>Original:</strong> <em>Réactivation de PA_242</em></p>]]></description>
         </item>
     </channel>
 </rss>
