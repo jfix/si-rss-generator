@@ -4,6 +4,7 @@
 
 ### December
 
+- **6 December 2026** — 🟢 **New**: [LAP_15](https://www.instagram.com/explore/tags/LAP_15), [LAP_32](https://www.instagram.com/explore/tags/LAP_32), [LAP_61](https://www.instagram.com/explore/tags/LAP_61), [LAP_88](https://www.instagram.com/explore/tags/LAP_88)
 - **4 December 2026** — 🟡 **Damage**: [PA_339](https://www.instagram.com/explore/tags/PA_339), [MUN_04](https://www.instagram.com/explore/tags/MUN_04)
 
 ### November
