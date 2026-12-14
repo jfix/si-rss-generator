@@ -4,7 +4,7 @@
 
 ### December
 
-- **13 December 2026** — 🟡 **Damage**: [ROM_05](https://www.instagram.com/explore/tags/ROM_05)
+- **13 December 2026** — 🟡 **Damage**: [MUN_10](https://www.instagram.com/explore/tags/MUN_10), [ROM_05](https://www.instagram.com/explore/tags/ROM_05)
 - **10 December 2026** — 🟡 **Damage**: [ROM_16](https://www.instagram.com/explore/tags/ROM_16)
 - **8 December 2026** — ⚪ **Unknown**: [LAP_32](https://www.instagram.com/explore/tags/LAP_32)
 - **7 December 2026** — 🔴 **Destruction**: [PA_1234](https://www.instagram.com/explore/tags/PA_1234)
