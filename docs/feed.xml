@@ -4,7 +4,7 @@
         <title>Space Invaders News</title>
         <link>https://jfix.github.io/si-rss-generator</link>
         <description>Latest updates on Space Invaders creations, destructions, and damage. Data sourced from invader-spotter.art - a community project tracking Space Invaders worldwide.</description>
-        <lastBuildDate>Wed, 16 Dec 2026 22:56:59 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 23:26:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>SI RSS Generator</generator>
         <language>en</language>
@@ -15,6 +15,13 @@
             <link>https://jfix.github.io/si-rss-generator</link>
         </image>
         <copyright>Data from invader-spotter.art - SI RSS Generator</copyright>
+        <item>
+            <title><![CDATA[Thursday, December 17, 2026]]></title>
+            <link>https://jfix.github.io/si-rss-generator/#2026-12-17</link>
+            <guid>https://jfix.github.io/si-rss-generator#2026-12-17</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[<ul><li>🟢 <strong>new</strong>: BDA_43</li></ul><p><strong>Original:</strong> <em>Ajout du dernier SI manquant de l&#039;invasion des Bermudes: BDA_43</em></p>]]></description>
+        </item>
         <item>
             <title><![CDATA[Wednesday, December 16, 2026]]></title>
             <link>https://jfix.github.io/si-rss-generator/#2026-12-16</link>
