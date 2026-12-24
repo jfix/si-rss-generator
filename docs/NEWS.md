@@ -4,7 +4,7 @@
 
 ### December
 
-- **23 December 2026** — 🟡 **Damage**: [MAN_05](https://www.instagram.com/explore/tags/MAN_05), [MAN_10](https://www.instagram.com/explore/tags/MAN_10)
+- **23 December 2026** — 🟡 **Damage**: [MAN_05](https://www.instagram.com/explore/tags/MAN_05), [MAN_10](https://www.instagram.com/explore/tags/MAN_10), [MAN_13](https://www.instagram.com/explore/tags/MAN_13)
 - **22 December 2026** — 🔴 **Destruction**: [LDN_53](https://www.instagram.com/explore/tags/LDN_53)
 - **20 December 2026** — 🔴 **Destruction**: [GNV_08](https://www.instagram.com/explore/tags/GNV_08), [GNV_01](https://www.instagram.com/explore/tags/GNV_01), [PA_1552](https://www.instagram.com/explore/tags/PA_1552)
 - **18 December 2026** — 🟢 **New**: [PA_1599](https://www.instagram.com/explore/tags/PA_1599), [PA_1600](https://www.instagram.com/explore/tags/PA_1600), [PA_1601](https://www.instagram.com/explore/tags/PA_1601)

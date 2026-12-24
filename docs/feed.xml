@@ -4,7 +4,7 @@
         <title>Space Invaders News</title>
         <link>https://jfix.github.io/si-rss-generator</link>
         <description>Latest updates on Space Invaders creations, destructions, and damage. Data sourced from invader-spotter.art - a community project tracking Space Invaders worldwide.</description>
-        <lastBuildDate>Wed, 23 Dec 2026 22:41:14 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 05:28:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>SI RSS Generator</generator>
         <language>en</language>
@@ -20,7 +20,7 @@
             <link>https://jfix.github.io/si-rss-generator/#2026-12-23</link>
             <guid>https://jfix.github.io/si-rss-generator#2026-12-23</guid>
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[<ul><li>🟡 <strong>damage</strong>: MAN_05, MAN_10</li></ul><p><strong>Original:</strong> <em>Dégradation de MAN_05 et MAN_10</em></p>]]></description>
+            <description><![CDATA[<ul><li>🟡 <strong>damage</strong>: MAN_05, MAN_10, MAN_13</li></ul><p><strong>Original:</strong> <em>Dégradation de MAN_05, MAN_10 et MAN_13</em></p>]]></description>
         </item>
         <item>
             <title><![CDATA[Tuesday, December 22, 2026]]></title>
