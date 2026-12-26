@@ -4,7 +4,7 @@
         <title>Space Invaders News</title>
         <link>https://jfix.github.io/si-rss-generator</link>
         <description>Latest updates on Space Invaders creations, destructions, and damage. Data sourced from invader-spotter.art - a community project tracking Space Invaders worldwide.</description>
-        <lastBuildDate>Thu, 24 Dec 2026 13:29:52 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 23:27:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>SI RSS Generator</generator>
         <language>en</language>
@@ -15,6 +15,13 @@
             <link>https://jfix.github.io/si-rss-generator</link>
         </image>
         <copyright>Data from invader-spotter.art - SI RSS Generator</copyright>
+        <item>
+            <title><![CDATA[Saturday, December 26, 2026]]></title>
+            <link>https://jfix.github.io/si-rss-generator/#2026-12-26</link>
+            <guid>https://jfix.github.io/si-rss-generator#2026-12-26</guid>
+            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[<ul><li>🟡 <strong>damage</strong>: WN_23</li></ul><p><strong>Original:</strong> <em>Dégradation de WN_23</em></p>]]></description>
+        </item>
         <item>
             <title><![CDATA[Thursday, December 24, 2026]]></title>
             <link>https://jfix.github.io/si-rss-generator/#2026-12-24</link>
@@ -497,13 +504,6 @@
             <guid>https://jfix.github.io/si-rss-generator#2026-09-27</guid>
             <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[<ul><li>🟢 <strong>reactivated</strong>: PA_207, PA_267, PA_692</li></ul><p><strong>Original:</strong> <em>Réactivation de PA_207, PA_267 et PA_692</em></p>]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Saturday, September 26, 2026]]></title>
-            <link>https://jfix.github.io/si-rss-generator/#2026-09-26</link>
-            <guid>https://jfix.github.io/si-rss-generator#2026-09-26</guid>
-            <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[<ul><li>⚪ <strong>unknown</strong>: PA_1324</li></ul><p><strong>Original:</strong> <em>Mise à jour du statut de PA_1324</em></p>]]></description>
         </item>
     </channel>
 </rss>
