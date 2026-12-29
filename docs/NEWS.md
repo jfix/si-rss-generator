@@ -4,6 +4,7 @@
 
 ### December
 
+- **28 December 2026** — ⚪ **Unknown**: [PA_592](https://www.instagram.com/explore/tags/PA_592)
 - **27 December 2026** — 🔴 **Destruction**: [PA_419](https://www.instagram.com/explore/tags/PA_419)
 - **26 December 2026** — 🟡 **Damage**: [WN_23](https://www.instagram.com/explore/tags/WN_23)
 - **24 December 2026** — 🟡 **Damage**: [MAN_26](https://www.instagram.com/explore/tags/MAN_26), [MAN_29](https://www.instagram.com/explore/tags/MAN_29)
